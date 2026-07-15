@@ -27,7 +27,7 @@ export function PagoCreateForm({ onCreated, onError }: PagoCreateFormProps) {
       setEstudianteId('')
       setMonto('')
     } catch {
-      onError('No se pudo crear el pago (¿500 aleatorio o uuid inválido?)')
+      onError('No se pudo crear el pago')
     } finally {
       setSubmitting(false)
     }
