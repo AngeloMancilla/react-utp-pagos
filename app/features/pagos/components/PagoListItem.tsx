@@ -56,7 +56,7 @@ export function PagoListItem({ pago, onUpdated, onDeleted, onError }: PagoListIt
         <p className="font-medium">
           {pago.estudiante.codigo} — {pago.estudiante.nombre} {pago.estudiante.apellido}
         </p>
-        <p className="truncate text-xs text-zinc-500">{pago.id}</p>
+        <p className="truncate text-xs text-zinc-500">{pago.estudiante.id}</p>
       </div>
 
       <div className="flex flex-wrap items-end gap-2">
