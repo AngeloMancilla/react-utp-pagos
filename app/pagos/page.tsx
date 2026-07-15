@@ -1,10 +1,9 @@
-'use client'
-import React from 'react'
+import PagosPage from '../features/pagos/components/PagosPage'
 
-function PagosPage() {
+function Page() {
   return (
-    <div>PagosPage</div>
+    <PagosPage />
   )
 }
 
-export default PagosPage
+export default Page

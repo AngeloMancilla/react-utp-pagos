@@ -1,9 +1,8 @@
-import React from 'react'
-import PagosPage from './pagos/page'
+import Page from './pagos/page'
 
 function Home() {
   return (
-    <PagosPage />
+    <Page />
   )
 }
 
